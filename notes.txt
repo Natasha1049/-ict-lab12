@@ -1,0 +1,2 @@
+Login form: users can enter a name and password.
+Summary: Git tracks changes and GitHub shares them online.
